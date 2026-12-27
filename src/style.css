@@ -36,3 +36,15 @@ ul { list-style: none; padding: 0; }
 li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #e5e7eb; }
 li.xong span { text-decoration: line-through; color: #6b7280; }
 footer { text-align: center; padding: 16px; color: #6b7280; }
+
+.thanh-cong-cu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  gap: 8px;
+}
+.thanh-cong-cu p { margin: 0; font-size: 14px; color: #4b5563; }
+.nut-phu { background: #6b7280; font-size: 13px; padding: 6px 12px; }
+.nut-phu:hover { background: #4b5563; }
+li span { cursor: pointer; flex: 1; padding-right: 8px; }

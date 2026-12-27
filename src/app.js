@@ -5,6 +5,7 @@ const form = document.getElementById("form-todo");
 const oNhap = document.getElementById("o-nhap");
 const ul = document.getElementById("ds-viec");
 const thongKe = document.getElementById("thong-ke");
+const nutXoaXong = document.getElementById("xoa-xong");
 
 function luu() {
   localStorage.setItem(KHOA, JSON.stringify(dsViec));
@@ -50,3 +51,11 @@ form.addEventListener("submit", (e) => {
 });
 
 hienThi();
+
+if (nutXoaXong) {
+  nutXoaXong.addEventListener("click", () => {
+    dsViec = dsViec.filter(v => !v.xong);
+    luu();
+    hienThi();
+  });
+}
