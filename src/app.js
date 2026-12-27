@@ -59,3 +59,15 @@ if (nutXoaXong) {
     hienThi();
   });
 }
+const nutNenToi = document.getElementById("nut-nen-toi");
+if (localStorage.getItem("nenToi") === "1") {
+  document.body.classList.add("nen-toi");
+  if (nutNenToi) nutNenToi.textContent = "Chế độ nền sáng";
+}
+if (nutNenToi) {
+  nutNenToi.addEventListener("click", () => {
+    const batToi = document.body.classList.toggle("nen-toi");
+    localStorage.setItem("nenToi", batToi ? "1" : "0");
+    nutNenToi.textContent = batToi ? "Chế độ nền sáng" : "Chế độ nền tối";
+  });
+}
